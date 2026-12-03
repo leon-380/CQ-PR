@@ -1,0 +1,6 @@
+interface:
+  display_name: "HKCRA Cheque Request"
+  short_description: "製作及檢查 CQ，核對實付金額、活動代碼、費用分類與列印格式"
+  default_prompt: "請使用 $hkcra-cheque-request，按我提供的範本及附件製作 CQ，核對金額、選碼和列印版面。"
+policy:
+  allow_implicit_invocation: true
